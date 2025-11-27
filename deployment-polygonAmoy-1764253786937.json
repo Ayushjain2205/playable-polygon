@@ -1,0 +1,7 @@
+{
+  "gameTokenTemplate": "0x0882CAc0fBe26ACA9fdED8a88A6f6c2043609D6C",
+  "gameTokenFactory": "0xab8CF91658009e0Eb123c60bCe2120A7E13C9ff2",
+  "deployer": "0x37fcE72a7397E5FDdEe880F9AAafC26d0F751782",
+  "network": "polygonAmoy",
+  "chainId": 80002
+}
